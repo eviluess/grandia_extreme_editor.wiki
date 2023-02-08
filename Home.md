@@ -32,8 +32,9 @@
 
 * 魔法蛋的内藏魔法 | Magics inside each Mana Egg | マナ・エッグの内蔵魔法
 * 魔法的详细参数 | Detail Parameters of all Magics | 魔法の全てのパラメータ
-* 身上道具 | Items | アイテム
+* 实时干预魔法蛋合成的结果 | Overwrite the Mana Egg Generation Result in real-time | リアルタイムで介入してマナ・エッグの合成する結果の変更
+* 必杀技的详细参数 | Detail Parameters of all Moves | 必殺技の全てのパラメータ
+* 合体技的详细参数 | Detail Parameters of all Combi-Moves | 合体技の全てのパラメータ
+* 技能书的详细参数 | Detail Parameters of all Skill Books | スキルブックの全てのパラメータ
 * 队伍编成 | Party Editing | パーティーの編成
-* 实时干预魔法蛋合成的结果 | Overwrite the Mana Egg Generation Result in real-time | マナ・エッグの
-* 必杀技的详细参数 | Detail Parameters of all Moves | 下記の内容を変更できる
-* 合体技的详细参数 | Detail Parameters of all Combi-Moves| 下記の内容を変更できる
+* 身上道具（常用于决定羊皮纸生成的技能） | Items | アイテム。羊皮紙より転換するスキルを決定できる
