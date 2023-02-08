@@ -24,7 +24,7 @@
 
 [GitHub](https://github.com/eviluess/grandia_extreme_editor/raw/main/gxe-v3.0.1.7z)
 
-[百度网盘](https://pan.baidu.com/s/1nOP-BnAM__6buqo45JnOoQ?pwd=evil)
+[百度网盘](https://pan.baidu.com/s/18wpKmq2vg753Em8mFsxpEw?pwd=evig)
 
 
 ## 2013.12.18 | v3.0.0 | 旧版 | Old Version, Discontinued | 過去のリリース（メンテナンス停止）
