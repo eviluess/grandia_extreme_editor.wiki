@@ -27,7 +27,7 @@
 [百度网盘](https://pan.baidu.com/s/1nOP-BnAM__6buqo45JnOoQ?pwd=evil)
 
 
-## 2013.12.18 | v3.0.0 | Old Version, Discontinued | 過去のリリース（メンテナンス停止）
+## 2013.12.18 | v3.0.0 | 旧版 | Old Version, Discontinued | 過去のリリース（メンテナンス停止）
 
 [Google Code](http://code.google.com/p/grandiax-mana-egg-table-generator/wiki/GrandiaXManaEggTableGenerator)
 
