@@ -1,0 +1,32 @@
+# 格兰蒂亚X（Grandia X/Extreme, グランディア・エクストリーム）（PS2）修改工具
+
+# [最终用户许可协议](https://github.com/eviluess/kontakt_library_register_oc/wiki/最终用户许可协议) | [End-User-License-Agreement](https://github.com/eviluess/kontakt_library_register_oc/wiki/End-User-License-Agreement)  | [ エンドユーザ使用許諾契約]( https://github.com/eviluess/kontakt_library_register_oc/wiki/エンドユーザ使用許諾契約)
+
+为了避免之前Kontakt入库工具的悲剧重演，不得已加上这个协议，领略过了国人的无耻。
+
+具体可参考：![CSDN盗用后牟利的投诉正文](https://github.com/eviluess/kontakt_library_register_oc/raw/main/%E6%8A%95%E8%AF%89%E4%BF%A1%E6%81%AF.png)
+
+
+# 视频讲解 | Video Demo | 説明動画
+
+[格兰蒂亚X修改器完整功能演示 | Walkthrough of the Grandia X Editor | グランディア・エクストリーム　エディターの使い方](https://www.bilibili.com/video/BV1kP411G7sZ/)
+
+
+# 更新历史 | History | 更新履歴
+
+## 2023.2.8 | v3.0.1
+
+支持64位和32位PCSX2模拟器 | Support 32 & 64-bit PCSX2 Emulator| 32と64-bitのPCSX2 エミュレーターに対応
+
+适配高DPI显示器 | Support HI-DPI Monitors | HI-DPIモニターに対応
+
+### 下载 | Downloads | ダウンロード:
+
+[GitHub](https://github.com/eviluess/grandia_extreme_editor/raw/main/gxe-v3.0.1.7z)
+
+[百度网盘](https://pan.baidu.com/s/1nOP-BnAM__6buqo45JnOoQ?pwd=evil)
+
+
+## 2013.12.18 | v3.0.0 | Old Version, Discontinued | 過去のリリース（メンテナンス停止）
+支持如下内容的修改 | Support Modifying Following Contents| 下記の内容を変更できる
+
