@@ -30,3 +30,10 @@
 ## 2013.12.18 | v3.0.0 | Old Version, Discontinued | 過去のリリース（メンテナンス停止）
 支持如下内容的修改 | Support Modifying Following Contents| 下記の内容を変更できる
 
+* 魔法蛋的内藏魔法 | Magics inside each Mana Egg | マナ・エッグの内蔵魔法
+* 魔法的详细参数 | Detail Parameters of all Magics | 魔法の全てのパラメータ
+* 身上道具 | Items | アイテム
+* 队伍编成 | Party Editing | パーティーの編成
+* 实时干预魔法蛋合成的结果 | Overwrite the Mana Egg Generation Result in real-time | マナ・エッグの
+* 必杀技的详细参数 | Detail Parameters of all Moves | 下記の内容を変更できる
+* 合体技的详细参数 | Detail Parameters of all Combi-Moves| 下記の内容を変更できる
