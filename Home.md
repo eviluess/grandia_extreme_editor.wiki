@@ -28,6 +28,9 @@
 
 
 ## 2013.12.18 | v3.0.0 | Old Version, Discontinued | 過去のリリース（メンテナンス停止）
+
+[Google Code](http://code.google.com/p/grandiax-mana-egg-table-generator/wiki/GrandiaXManaEggTableGenerator)
+
 支持如下内容的修改 | Support Modifying Following Contents| 下記の内容を変更できる
 
 * 魔法蛋的内藏魔法 | Magics inside each Mana Egg | マナ・エッグの内蔵魔法
@@ -38,3 +41,5 @@
 * 技能书的详细参数 | Detail Parameters of all Skill Books | スキルブックの全てのパラメータ
 * 队伍编成 | Party Editing | パーティーの編成
 * 身上道具（常用于决定羊皮纸生成的技能） | Items | アイテム。羊皮紙より転換するスキルを決定できる
+
+
