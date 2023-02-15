@@ -9,7 +9,7 @@
 
 # 视频讲解 | Video Demo | 説明動画
 
-[格兰蒂亚X修改器完整功能演示 | Walkthrough of the Grandia X Editor | グランディア・エクストリーム　エディターの使い方](https://www.bilibili.com/video/BV1kP411G7sZ/)
+[格兰蒂亚X修改器完整功能演示 | Walkthrough of the Grandia X Editor | グランディア・エクストリーム　エディターの使い方](https://www.bilibili.com/video/BV1DR4y1i7p5/)
 
 
 # 更新历史 | History | 更新履歴
@@ -27,7 +27,7 @@
 [百度网盘](https://pan.baidu.com/s/18wpKmq2vg753Em8mFsxpEw?pwd=evig)
 
 
-## 2013.12.18 | v3.0.0 | 旧版 | Old Version, Discontinued | 過去のリリース（メンテナンス停止）
+## 2013.01.26 | v2.3.1 | 旧版 | Old Version, Discontinued | 過去のリリース（メンテナンス停止）
 
 [Google Code](http://code.google.com/p/grandiax-mana-egg-table-generator/wiki/GrandiaXManaEggTableGenerator)
 
