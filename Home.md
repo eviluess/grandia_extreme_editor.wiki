@@ -7,10 +7,11 @@
 具体可参考：![CSDN盗用后牟利的投诉正文](https://github.com/eviluess/kontakt_library_register_oc/raw/main/%E6%8A%95%E8%AF%89%E4%BF%A1%E6%81%AF.png)
 
 
-# 视频讲解 | Video Demo | 説明動画
+# 格兰蒂亚X修改器完整功能演示的视频讲解 | Video Walkthrough of the Grandia X Editor | グランディア・エクストリーム　エディターの説明動画
 
-[格兰蒂亚X修改器完整功能演示 | Walkthrough of the Grandia X Editor | グランディア・エクストリーム　エディターの使い方](https://www.bilibili.com/video/BV1DR4y1i7p5/)
+[B站](https://www.bilibili.com/video/BV1DR4y1i7p5/)
 
+[YouTube](https://youtu.be/LyHHWDpkbZo)
 
 # 更新历史 | History | 更新履歴
 
