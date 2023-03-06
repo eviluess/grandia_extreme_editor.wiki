@@ -15,9 +15,19 @@
 
 # 更新历史 | History | 更新履歴
 
+## 2023.3.6 | v3.0.2
+
+解决Windows7上不支持的GetDpiForWindow问题 | Solve the problem of GetDpiForWindow not supported on Windows7 | Windows7でサポートされていない GetDpiForWindow の問題を解決
+
+### 下载 | Downloads | ダウンロード:
+
+[GitHub](https://github.com/eviluess/grandia_extreme_editor/raw/main/gxe-v3.0.2.7z)
+
+[百度网盘](https://pan.baidu.com/s/18wpKmq2vg753Em8mFsxpEw?pwd=evig)
+
 ## 2023.2.8 | v3.0.1
 
-支持64位和32位PCSX2模拟器 | Support 32 & 64-bit PCSX2 Emulator| 32と64-bitのPCSX2 エミュレーターに対応
+支持64位和32位PCSX2模拟器 | Support 32 & 64-bit PCSX2 Emulator | 32と64-bitのPCSX2 エミュレーターに対応
 
 适配高DPI显示器 | Support HI-DPI Monitors | HI-DPIモニターに対応
 
